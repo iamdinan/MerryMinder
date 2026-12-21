@@ -36,6 +36,7 @@ Status key: `[x]` done, `[x]` left.
 
 ## Phase 7: Docs
 - [x] README and banner (`assets/banner.svg`)
+- [x] List of interactions (`FEATURES.md`)
 
 ## What's left
 Nothing from the brief. Not tested: real phones, Safari, Firefox, and how the sounds come across by ear.

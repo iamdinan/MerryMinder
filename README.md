@@ -4,7 +4,7 @@
 
 A playful, interactive page that counts down to midnight on December 25 in your local time.
 Click around the snowy scene: Santa, the reindeer, the snowman, the trees and the gifts all react.
-There are a couple of easter eggs to find, too.
+There are a couple of easter eggs to find, too. See [everything you can do](FEATURES.md).
 
 **Live:** [christmas-countdown.publicvm.com](https://christmas-countdown.publicvm.com)
 
