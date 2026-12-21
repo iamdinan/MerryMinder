@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Christmas Countdown</title>
+  <meta name="description" content="A playful, interactive countdown to Christmas Day.">
+  <meta name="theme-color" content="#0c1038">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l11 14h-5l7 9H3l7-9H5z' fill='%23237a55'/%3E%3Cpath d='M14 25h4v5h-4z' fill='%238a5a3c'/%3E%3Ccircle cx='16' cy='4' r='3' fill='%23ffd76a'/%3E%3C/svg%3E">
+  <!-- Optional festive font. It loads without blocking and falls back to system fonts offline. -->
+  <link rel="stylesheet" media="print" onload="this.media='all'"
+        href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Lilita+One&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Layers, back to front: sky, scene, snow, countdown, santa, effects, bubbles -->
+  <div id="sky" class="layer"></div>
+
+  <div id="scene" class="layer">
+    <div id="hills"></div>
+    <div class="prop tree tree-far-a" data-art="tree" data-seed="4"></div>
+    <div class="prop tree tree-far-b" data-art="tree" data-seed="9"></div>
+    <div class="prop tree tree-side" data-art="tree" data-seed="6"></div>
+    <div class="prop house" data-art="house"></div>
+    <div class="prop tree tree-big" data-art="tree" data-seed="2"></div>
+    <div class="prop snowman" data-art="snowman"></div>
+    <div class="prop gift gift-1" data-art="gift" data-gift="confetti"></div>
+    <div class="prop gift gift-2" data-art="gift" data-gift="message"></div>
+    <div class="prop gift gift-3" data-art="gift" data-gift="toy"></div>
+    <div class="prop gift gift-4" data-art="gift" data-gift="snow"></div>
+  </div>
+
+  <canvas id="snow" class="layer" aria-hidden="true"></canvas>
+
+  <div id="lights" aria-hidden="true"></div>
+
+  <main id="ui">
+    <h1 id="headline">Christmas is coming</h1>
+    <div id="countdown"></div>
+    <p id="tagline"></p>
+    <!-- Refreshed once a minute, so screen readers get a calm summary -->
+    <p id="countdown-text" class="sr-only" role="timer"></p>
+  </main>
+
+  <button id="sound-toggle" type="button" aria-pressed="false" aria-label="Sound effects" title="Turn sounds on">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z" fill="currentColor"/>
+      <path class="waves" d="M15 9q2.500 3 0 6M17.500 6.500q5 5.500 0 11"/>
+      <path class="cross" d="M15.500 9.500l5 5M20.500 9.500l-5 5"/>
+    </svg>
+  </button>
+
+  <p id="credit">Enchanted by <a href="https://iamdinan.github.io" target="_blank" rel="noopener">Dinan</a> <span aria-hidden="true">🪄</span></p>
+
+  <div id="santa" class="layer"></div>
+  <canvas id="fx" class="layer" aria-hidden="true"></canvas>
+  <div id="bubbles" class="layer"></div>
+  <p id="announcer" class="sr-only" role="status"></p>
+
+  <!-- Classic scripts rather than ES modules: browsers block module imports on file:// -->
+  <script src="js/core.js"></script>
+  <script src="js/time.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/bubble.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/snow.js"></script>
+  <script src="js/sky.js"></script>
+  <script src="js/lights.js"></script>
+  <script src="js/trees.js"></script>
+  <script src="js/snowman.js"></script>
+  <script src="js/gifts.js"></script>
+  <script src="js/house.js"></script>
+  <script src="js/reindeer.js"></script>
+  <script src="js/santa.js"></script>
+  <script src="js/celebrate.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
