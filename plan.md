@@ -34,5 +34,8 @@ Status key: `[x]` done, `[x]` left.
 - [x] Every interaction
 - [x] Mobile viewport, reduced motion, console clean
 
+## Phase 7: Docs
+- [x] README and banner (`assets/banner.svg`)
+
 ## What's left
 Nothing from the brief. Not tested: real phones, Safari, Firefox, and how the sounds come across by ear.
