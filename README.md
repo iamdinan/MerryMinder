@@ -27,4 +27,8 @@ and `/` as the output directory.
 
 ---
 
+## License
+
+[MIT](LICENSE)
+
 Enchanted by [Dinan](https://iamdinan.github.io) 🪄
