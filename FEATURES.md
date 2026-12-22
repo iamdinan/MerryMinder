@@ -1,6 +1,6 @@
 # Things to do
 
-Everything a visitor can do on the [Christmas Countdown](README.md) page. Clicks also work as taps,
+Everything a visitor can do on the [MerryMinder](README.md) page. Clicks also work as taps,
 and most items respond to the keyboard: Tab to reach them, then Enter or Space.
 
 ## Sky

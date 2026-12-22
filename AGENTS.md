@@ -1,4 +1,4 @@
-# Christmas countdown
+# MerryMinder
 
 A single interactive page that counts down to December 25, 00:00 local time. Plain HTML, CSS and
 JavaScript: no framework, build step or packages.
@@ -9,6 +9,10 @@ Open `index.html` by double-clicking it. No server is needed.
 URL parameters for testing:
 - `?now=2026-12-24T23:59:50` starts the clock at that local time
 - `?motion=reduce` or `?motion=full` overrides the system motion preference
+
+## Deploy
+Cloudflare Pages serves the repo root at https://merryminder.pages.dev and deploys every push to
+`main`. There is no build command and no custom domain.
 
 ## Test
 - `node tests/time.test.js` checks the date math. Run it after touching `js/time.js`.

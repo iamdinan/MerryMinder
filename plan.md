@@ -1,6 +1,6 @@
 # Plan
 
-Status key: `[x]` done, `[x]` left.
+Status key: `[x]` done, `[ ]` left.
 
 ## Phase 1: Layout and countdown
 - [x] index.html skeleton, layers, night-sky gradient
@@ -37,6 +37,10 @@ Status key: `[x]` done, `[x]` left.
 ## Phase 7: Docs
 - [x] README and banner (`assets/banner.svg`)
 - [x] List of interactions (`FEATURES.md`)
+
+## Phase 8: Hosting
+- [x] Cloudflare Pages at merryminder.pages.dev, deployed from `main`
+- [x] Repo renamed to MerryMinder; GitHub Pages `CNAME` removed
 
 ## What's left
 Nothing from the brief. Not tested: real phones, Safari, Firefox, and how the sounds come across by ear.

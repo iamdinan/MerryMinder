@@ -122,7 +122,6 @@
 
   X.countdown = {
     cards,
-    now,
     init() {
       const root = document.getElementById('countdown');
       UNITS.forEach((u) => { cards[u] = createCard(u); root.append(cards[u].el); });

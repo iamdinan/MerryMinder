@@ -160,7 +160,6 @@
   X.fx = {
     PARTY,
     spawn,
-    count: () => live.length,
     init() {
       X.onResize(() => { ctx = X.fitCanvas(canvas); });
       X.onFrame(update);

@@ -96,6 +96,5 @@
   X.sound = {
     init() { button.addEventListener('click', toggle); },
     play(name, arg) { if (on) SOUNDS[name](audio.currentTime + 0.02, arg); },
-    isOn: () => on,
   };
 }());
