@@ -108,7 +108,9 @@
       lastMinute = minute;
       const summary = `${s.days} days, ${s.hours} hours and ${s.minutes} minutes until Christmas`;
       document.getElementById('countdown-text').textContent = s.isChristmas ? 'It is Christmas Day' : summary;
-      document.title = s.isChristmas ? 'Merry Christmas!' : `${s.days}d ${s.hours}h ${s.minutes}m to Christmas`;
+      document.title = s.isChristmas
+        ? 'Merry Christmas! · MerryMinder'
+        : `${s.days}d ${s.hours}h ${s.minutes}m to Christmas · MerryMinder`;
     }
   }
 

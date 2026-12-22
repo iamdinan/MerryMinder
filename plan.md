@@ -42,5 +42,11 @@ Status key: `[x]` done, `[ ]` left.
 - [x] Cloudflare Pages at merryminder.pages.dev, deployed from `main`
 - [x] Repo renamed to MerryMinder; GitHub Pages `CNAME` removed
 
+## Phase 9: Search and sharing
+- [x] Search Console verification file
+- [x] Title, description, canonical URL, Open Graph and Twitter tags, structured data
+- [x] Link-preview image (`assets/og-image.png`), `robots.txt`, `sitemap.xml`
+- [ ] Submit the sitemap and request indexing in Search Console
+
 ## What's left
 Nothing from the brief. Not tested: real phones, Safari, Firefox, and how the sounds come across by ear.

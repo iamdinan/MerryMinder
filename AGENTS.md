@@ -22,7 +22,7 @@ Cloudflare Pages serves the repo root at https://merryminder.pages.dev and deplo
 ## Files
 | Path | Role |
 | --- | --- |
-| `index.html` | Layers and placeholders, script order |
+| `index.html` | Layers and placeholders, script order; title, description, preview and search tags |
 | `css/style.css` | All styles, in numbered sections |
 | `js/core.js` | The `XMAS` global: math, motion preference, pointer, frame loop, `play`, `interactive` |
 | `js/time.js` | Pure countdown math, shared with Node |
@@ -36,6 +36,9 @@ Cloudflare Pages serves the repo root at https://merryminder.pages.dev and deplo
 | `js/reindeer.js`, `js/santa.js` | Reindeer reactions; flight path, loop, trail, gift rain |
 | `js/celebrate.js` | Christmas Day effects |
 | `js/main.js` | Starts the features in order |
+| `assets/og-image.png` | 1200x630 link-preview image, made from `assets/banner.svg` |
+| `robots.txt`, `sitemap.xml` | Crawler rules (skip `*.md` and `tests/`) and the page list |
+| `google*.html` | Google Search Console verification. Do not delete |
 
 ## Conventions
 - Classic scripts, not ES modules: browsers block module imports on `file://`.
@@ -47,6 +50,8 @@ Cloudflare Pages serves the repo root at https://merryminder.pages.dev and deplo
 - Do not put endless CSS animations inside large SVGs. They repaint every frame; see `lights.js`.
 - Scene sizes use `--u`, one design pixel on a 1280x720 stage.
 - Keep `plan.md` up to date.
+- Keep the page's `<title>`, description and `og:` tags in step, and the name "MerryMinder" in
+  `document.title` (`countdown.js`). Update `lastmod` in `sitemap.xml` when the page changes.
 
 ## Easter eggs
 - Click Santa five times: gift rain.

@@ -1,0 +1,6 @@
+# Project notes and tests are not part of the site
+User-agent: *
+Disallow: /*.md$
+Disallow: /tests/
+
+Sitemap: https://merryminder.pages.dev/sitemap.xml
