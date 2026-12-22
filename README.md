@@ -31,4 +31,6 @@ and `/` as the output directory.
 
 [MIT](LICENSE)
 
+---
+
 Enchanted by [Dinan](https://iamdinan.github.io) 🪄
