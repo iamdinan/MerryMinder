@@ -46,7 +46,10 @@ Status key: `[x]` done, `[ ]` left.
 - [x] Search Console verification file
 - [x] Title, description, canonical URL, Open Graph and Twitter tags, structured data
 - [x] Link-preview image (`assets/og-image.png`), `robots.txt`, `sitemap.xml`
+- [x] Fixed page title, so search results do not show the remaining time
+- [x] Icon files for Google Search and phone home screens
 - [ ] Submit the sitemap and request indexing in Search Console
 
 ## What's left
-Nothing from the brief. Not tested: real phones, Safari, Firefox, and how the sounds come across by ear.
+- The open Search Console item in Phase 9.
+- Not tested: real phones, Safari, Firefox, and how the sounds come across by ear.

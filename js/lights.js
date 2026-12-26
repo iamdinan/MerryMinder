@@ -1,5 +1,6 @@
 /*
- * lights.js: the string of warm bulbs along the top. Each bulb swings and, with sound on, rings a note.
+ * lights.js: the string of warm bulbs along the top, and the blinking for it and the trees.
+ * Each bulb swings when clicked and, with sound on, rings a note.
  */
 (function () {
   'use strict';
@@ -29,7 +30,7 @@
         bulbs += `
           <g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${((k - 0.5) * -34).toFixed(1)})"><g data-interactive class="string-bulb blink-${i % 3}" data-i="${i}" fill="${COLORS[i % COLORS.length]}">
             <circle cy="12" r="17" opacity=".16"/><circle cy="12" r="10.5" opacity=".25"/>
-            <path d="M-3.5-1h7v5h-7z" fill="#2c3a35"/><path d="M-3.5 4h7q3 5 2 9-2 6-5.500 8-3.500-2-5.500-8-1-4 2-9z"/><path d="M-1.500 8q-2 4 0 8" stroke="#fff" stroke-width="1.5" fill="none" opacity=".7"/>
+            <path d="M-3.5-1h7v5h-7z" fill="#2c3a35"/><path d="M-3.5 4h7q3 5 2 9-2 6-5.5 8-3.5-2-5.5-8-1-4 2-9z"/><path d="M-1.5 8q-2 4 0 8" stroke="#fff" stroke-width="1.5" fill="none" opacity=".7"/>
           </g></g>`;
       }
     }

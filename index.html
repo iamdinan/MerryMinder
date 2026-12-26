@@ -33,14 +33,18 @@
   }
   </script>
   <meta name="theme-color" content="#0c1038">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l11 14h-5l7 9H3l7-9H5z' fill='%23237a55'/%3E%3Cpath d='M14 25h4v5h-4z' fill='%238a5a3c'/%3E%3Ccircle cx='16' cy='4' r='3' fill='%23ffd76a'/%3E%3C/svg%3E">
+  <!-- Tab icon. Google Search does not accept SVG, so the same tree is also saved as image files. -->
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/png" href="assets/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l11 14h-5l7 9H3l7-9H5z' fill='%23237a55'/%3E%3Cpath d='M14 25h4v5h-4z' fill='%238a5a3c'/%3E%3Ccircle cx='16' cy='4' r='3' fill='%23ffd76a'/%3E%3C/svg%3E">
   <!-- Optional festive font. It loads without blocking and falls back to system fonts offline. -->
   <link rel="stylesheet" media="print" onload="this.media='all'"
         href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Lilita+One&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- Layers, back to front: sky, scene, snow, countdown, santa, effects, bubbles -->
+  <!-- Layers, back to front: sky, scene, snow, lights, countdown, santa, effects, bubbles -->
   <div id="sky" class="layer"></div>
 
   <div id="scene" class="layer">
@@ -71,9 +75,9 @@
 
   <button id="sound-toggle" type="button" aria-pressed="false" aria-label="Sound effects" title="Turn sounds on">
     <svg viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z" fill="currentColor"/>
-      <path class="waves" d="M15 9q2.500 3 0 6M17.500 6.500q5 5.500 0 11"/>
-      <path class="cross" d="M15.500 9.500l5 5M20.500 9.500l-5 5"/>
+      <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/>
+      <path class="waves" d="M15 9q2.5 3 0 6M17.5 6.5q5 5.5 0 11"/>
+      <path class="cross" d="M15.5 9.5l5 5M20.5 9.5l-5 5"/>
     </svg>
   </button>
 

@@ -37,6 +37,7 @@ Cloudflare Pages serves the repo root at https://merryminder.pages.dev and deplo
 | `js/celebrate.js` | Christmas Day effects |
 | `js/main.js` | Starts the features in order |
 | `assets/og-image.png` | 1200x630 link-preview image, made from `assets/banner.svg` |
+| `favicon.ico`, `assets/icon-192.png`, `assets/apple-touch-icon.png` | The SVG tree icon from `index.html`, saved as images. Redo them if it changes |
 | `robots.txt`, `sitemap.xml` | Crawler rules (skip `*.md` and `tests/`) and the page list |
 | `google*.html` | Google Search Console verification. Do not delete |
 
@@ -50,9 +51,9 @@ Cloudflare Pages serves the repo root at https://merryminder.pages.dev and deplo
 - Do not put endless CSS animations inside large SVGs. They repaint every frame; see `lights.js`.
 - Scene sizes use `--u`, one design pixel on a 1280x720 stage.
 - Keep `plan.md` up to date.
-- Keep the page's `<title>`, description and `og:` tags in step, and the name "MerryMinder" in
-  `document.title` (`countdown.js`). Update `lastmod` in `sitemap.xml` when the page changes.
+- Keep the page's `<title>`, description and `og:` tags in step. Do not set `document.title` from
+  scripts: search engines run them and index the result. Update `lastmod` in `sitemap.xml` when the
+  page changes.
 
-## Easter eggs
-- Click Santa five times: gift rain.
-- Click the moon three times: northern lights.
+## Interactions
+`FEATURES.md` lists every interaction and easter egg. Update it when behaviour changes.

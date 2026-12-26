@@ -1,5 +1,5 @@
 /*
- * trees.js: shake on click, shedding snow and dropping a few ornaments. Hover speeds up the lights (CSS).
+ * trees.js: shake on click, shedding snow and dropping a few ornaments. lights.js blinks their bulbs.
  */
 (function () {
   'use strict';

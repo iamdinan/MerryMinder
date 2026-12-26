@@ -12,7 +12,7 @@
   const layer = document.getElementById('santa');
   const TAU = Math.PI * 2;
 
-  const members = []; // { el, w, h, back }, leader first
+  const members = []; // { el, w, h, back, pos }, leader first
   let reins;
   let scale = 1;
   let length = 0; // leader to sleigh
@@ -173,7 +173,7 @@
       reins = layer.querySelector('path');
       ['Rudolph', 'Dasher', 'Comet', 'Blitzen'].forEach((name) => members.push({ el: X.reindeer.create(name) }));
       const el = document.createElement('div');
-      el.className = 'flyer sleigh';
+      el.className = 'flyer';
       el.innerHTML = X.art.sleigh();
       members.push({ el });
       members.forEach((m) => layer.append(m.el));
@@ -187,7 +187,5 @@
       new ResizeObserver(layout).observe(document.getElementById('ui'));
       X.onFrame(update);
     },
-    /** For tests. */
-    state: () => ({ lead, speed, loop: !!loop, boost, members: members.map((m) => ({ ...m.pos })) }),
   };
 }());

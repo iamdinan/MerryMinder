@@ -101,7 +101,7 @@
           <path d="M89 232h8l-1 40q-6 0-10-2z" fill="#54341f"/>
           ${bodies}${lights}${ornaments}
           <circle class="star-halo" cx="100" cy="26" r="34" fill="url(#g-star)"/>
-          <path d="M100 5l6 13.5 14.6 1.6-11 9.8 3.2 14.4L100 37l-12.8 7.300 3.200-14.400-11-9.800 14.600-1.600z" fill="#ffe08a" stroke="#fff3c4" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M100 5l6 13.5 14.6 1.6-11 9.8 3.2 14.4L100 37l-12.8 7.3 3.2-14.4-11-9.8 14.6-1.6z" fill="#ffe08a" stroke="#fff3c4" stroke-width="1.5" stroke-linejoin="round"/>
         </g></g>
       </svg>`;
   }

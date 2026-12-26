@@ -158,7 +158,6 @@
   }
 
   X.fx = {
-    PARTY,
     spawn,
     init() {
       X.onResize(() => { ctx = X.fitCanvas(canvas); });

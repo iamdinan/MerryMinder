@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Christmas countdown
+   MerryMinder
    1 Base  2 Layers  3 Countdown  4 Scene layout  5 Art details
    6 Santa  7 Bubbles and controls  8 Responsive  9 Reduced motion
    ========================================================================== */
@@ -181,7 +181,7 @@ h1 {
 /* Each prop sets its width (--w) and height off the bottom (--b) in --u units */
 .prop { position: absolute; bottom: calc(var(--b) * var(--u)); width: calc(var(--w) * var(--u)); }
 .prop svg { display: block; width: 100%; overflow: visible; pointer-events: none; }
-.hit { pointer-events: auto; cursor: pointer; }
+.hit { pointer-events: auto; }
 
 .tree-far-a { --w: 118; --b: 158; left: 25%; }
 .tree-far-b { --w: 104; --b: 160; right: 31%; }
@@ -221,7 +221,7 @@ h1 {
 .moon-awake, .dizzy, .toy { visibility: hidden; }
 
 #lights svg { display: block; overflow: visible; }
-.string-bulb { pointer-events: auto; cursor: pointer; }
+.string-bulb { pointer-events: auto; }
 
 /* Pivots for the animated SVG groups */
 .sway, .wobble, .hop { transform-box: fill-box; transform-origin: 50% 100%; }

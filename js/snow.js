@@ -264,12 +264,5 @@
         flakes.push(f);
       }
     },
-
-    /** For tests. */
-    stats: () => ({
-      count: flakes.length,
-      drift: Math.max(...drift),
-      disturbed: flakes.filter((f) => Math.hypot(f.ex, f.ey) > 20).length,
-    }),
   };
 }());

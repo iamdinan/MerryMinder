@@ -42,11 +42,6 @@ and most items respond to the keyboard: Tab to reach them, then Enter or Space.
 - On December 25, the headline changes to "Merry Christmas!", with repeating confetti and heavier snow.
 - If a device is set to reduce motion, the effects are calmer. For example, stars only twinkle and Santa skips the loop.
 
-## URL options
-
-- `?now=2026-12-24T23:59:50` starts the clock at that local time, to preview Christmas Day.
-- `?motion=reduce` or `?motion=full` overrides the device's motion setting.
-
 ## Easter eggs
 
 <details>

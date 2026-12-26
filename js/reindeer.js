@@ -41,7 +41,7 @@
     create(name) {
       const isRudolph = name === 'Rudolph';
       const el = document.createElement('div');
-      el.className = 'flyer deer';
+      el.className = 'flyer';
       el.innerHTML = X.art.deer(isRudolph);
       team.push(el);
       X.interactive(el.querySelector('.hit'), {

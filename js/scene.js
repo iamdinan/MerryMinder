@@ -1,5 +1,5 @@
 /*
- * scene.js: puts the drawings from art.js into their placeholders.
+ * scene.js: puts the drawings from art.js into their placeholders, and handles background clicks.
  */
 (function () {
   'use strict';
